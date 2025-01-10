@@ -8,3 +8,4 @@ Email: weijin.luo@mail.utoronto.ca
 Hobbies: Golf, Gym ◡̈ 
 
 # Journal
+* Entry 1: [Account Setup and Docker Installation](https://github.com/bcb420-2025/WeiJin_Luo/wiki/Account-Setup-and-Docker-Installation)

@@ -11,8 +11,8 @@ Date completed: 2025-01-13
 
 
 ## Progress
-# Creating my own docker image based on https://hub.docker.com/r/risserlin/bcb420-base-image/tags
-Firstly I pulled the course docker image using this command
+
+Firstly I pulled the course docker image from https://hub.docker.com/r/risserlin/bcb420-base-image using this command
 
 ```bash 
 docker pull risserlin/bcb420-base-image:winter2025-arm64

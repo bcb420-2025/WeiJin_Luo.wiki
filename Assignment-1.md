@@ -12,6 +12,7 @@ Date completed:
 
 ## Progress
 1. ***Selecting a dataset***
+
 Firstly there are some conditions that the dataset must fulfil:
 * Has good coverage
 * Not older than 10 years

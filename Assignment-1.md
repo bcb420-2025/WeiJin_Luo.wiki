@@ -1,5 +1,5 @@
 ## Objective
-Account Setup and Docker installation
+Assignment 1 Data selection
 
 Time estimated: 3-4 h 
 

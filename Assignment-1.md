@@ -1,13 +1,13 @@
 ## Objective
 Assignment 1 Data selection
 
-Time estimated: 3-4 h 
+Time estimated: 5hrs
 
-Time taken: In progress
+Time taken: 12 hrs
 
 Date started: 2025-01-25
 
-Date completed: 
+Date completed: 2025-02-11
 
 
 ## Progress
@@ -36,9 +36,35 @@ It also fulfils the following criteria:
 * Has sufficient numbers of replicates as the study was performed with 30 participants in a randomized, controlled, double-blinded trial
 * I believe it measures a good amount of genes based on the platform BGISEQ-500
 
+** Watching Lectures
+Before getting started with A1, I first watched the lectures 4 and 5 as these were very important to learn how to clean the data and normalize it
 
+# Summary of Analysis and Assignment Task
 
+## Installing Necessary Packages
 
+First installed and loaded several R packages (`BiocManager`, `GEOquery`, `edgeR`, `biomaRt`, and `knitr`)
 
+## Downloading the Data
+
+1. Downloaded the dataset and supplementary files from the GEO database.
+2. Combined the gene expression data from individual sample files into a single dataframe for analysis.
+
+## Mapping Gene IDs to HUGO Symbols
+
+1. Checked for `NA` values and duplicated genes.
+2. Using `biomaRt`, I mapped the gene IDs to HUGO symbols.
+
+## Cleaning the Data
+
+1. Removed rows with `NA` HUGO symbols and rows with no expression across all samples.
+2. Replaced empty gene symbols with gene IDs.
+3. Handled duplicated HUGO symbols by removing them.
+4. Filtered out low gene counts by setting a threshold of **1 count per million (CPM)** in at least **15 samples**.
+
+## Normalization
+
+1. Created density plots to visualize the data before and after removing low count genes.
+2. Applied **TMM normalization** to the dataset and plotted the data
 
 {{CC-BY}}

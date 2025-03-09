@@ -11,3 +11,6 @@ Hobbies: Golf, Gym ◡̈
 * Entry 1: [Account Setup and Docker Installation](https://github.com/bcb420-2025/WeiJin_Luo/wiki/Account-Setup-and-Docker-Installation)
 * Entry 2: [Homework Assignment 1](https://github.com/bcb420-2025/WeiJin_Luo/wiki/Account-Setup-and-Docker-Installation)
 * Entry 3: [Assignment 1](https://github.com/bcb420-2025/WeiJin_Luo/wiki/Assignment-1)
+* Entry 4: [Homework Assignment 3](https://github.com/bcb420-2025/WeiJin_Luo/wiki/ClinVar:-Annotation-sources-Homework-Assignment)
+* Entry 5: [Homework Assignment 4]
+* Entry 6: [Assignment 2](https://github.com/bcb420-2025/WeiJin_Luo/wiki/Assignment-2)

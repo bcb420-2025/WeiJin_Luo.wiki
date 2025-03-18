@@ -13,7 +13,7 @@ Date completed: 2025-03-18
 ## Progress
 1. Firstly, I downloaded the [mesenchymal vs immuno rank](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk) file to my computer
 2. Next I read through https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html on how to run GSEA from R. I chose to use the image from [baderlab workshop docker image](https://hub.docker.com/r/risserlin/workshop_base_image) since it already had GSEA pre-installed so I could save some time with the setup
-3. Next I setup a R file to run GSEA and view my output results 
+3. Next I setup a [R file](https://github.com/bcb420-2025/WeiJin_Luo/blob/main/HW_GSEA/GSEA_HW.R) to run GSEA and view my output results 
 
 ## Questions:
 1. Explain the reasons for using each of the above parameters.

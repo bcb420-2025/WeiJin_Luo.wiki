@@ -14,3 +14,4 @@ Hobbies: Golf, Gym ◡̈
 * Entry 4: [Homework Assignment 3](https://github.com/bcb420-2025/WeiJin_Luo/wiki/ClinVar:-Annotation-sources-Homework-Assignment)
 * Entry 5: [Homework Assignment 4](https://github.com/bcb420-2025/WeiJin_Luo/wiki/Homework-Assignment:-G:Profiler)
 * Entry 6: [Assignment 2](https://github.com/bcb420-2025/WeiJin_Luo/wiki/Assignment-2)
+* Entry 7: [Homework Assignment 5 GSEA](https://github.com/bcb420-2025/WeiJin_Luo/wiki/Homework-Assignment:-GSEA)
